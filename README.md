@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/social-preview.png" alt="Amazon Ads MENA - Claude Skill" width="100%">
+
 # 🛒 Amazon Ads MENA — Claude Skill
 
 **Turn Claude into an Amazon PPC manager for amazon.eg · amazon.sa · amazon.ae**
