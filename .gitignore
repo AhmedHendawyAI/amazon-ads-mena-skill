@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+search_terms_actions.csv
+budget_plan.csv
+deal_prices.csv

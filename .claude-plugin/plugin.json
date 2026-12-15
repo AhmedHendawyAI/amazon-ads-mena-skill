@@ -1,0 +1,9 @@
+{
+  "name": "amazon-ads-mena",
+  "version": "1.0.0",
+  "description": "Amazon Ads playbook for amazon.eg / .sa / .ae sellers: ACoS caps, search-term harvesting, Arabic+English negatives, deal pricing across every FBA SKU, Buy Box fixes.",
+  "author": { "name": "Ahmed Adly Hendawy", "url": "https://github.com/a7aadly1987-hub" },
+  "homepage": "https://github.com/a7aadly1987-hub/amazon-ads-mena-skill",
+  "license": "MIT",
+  "keywords": ["amazon", "amazon-ads", "ppc", "mena", "egypt", "saudi", "uae", "arabic", "claude-skill"]
+}

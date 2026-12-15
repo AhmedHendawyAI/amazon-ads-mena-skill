@@ -1,0 +1,11 @@
+{
+  "name": "amazon-ads-mena",
+  "owner": { "name": "Ahmed Adly Hendawy", "url": "https://github.com/a7aadly1987-hub" },
+  "plugins": [
+    {
+      "name": "amazon-ads-mena",
+      "source": "./",
+      "description": "Amazon Ads playbook for MENA sellers (amazon.eg / .sa / .ae)."
+    }
+  ]
+}
