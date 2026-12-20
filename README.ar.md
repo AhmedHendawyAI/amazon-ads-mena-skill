@@ -32,7 +32,7 @@
 ## التثبيت
 في Claude Code:
 ```
-/plugin marketplace add a7aadly1987-hub/amazon-ads-mena-skill
+/plugin marketplace add AhmedHendawyAI/amazon-ads-mena-skill
 /plugin install amazon-ads-mena@amazon-ads-mena
 ```
 أو انسخ فولدر `skills/amazon-ads-mena` جوه `~/.claude/skills/`.

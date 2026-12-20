@@ -46,13 +46,13 @@ discount. This skill packs the playbook that fixed those problems in a live acco
 
 **Claude Code (plugin marketplace)**
 ```
-/plugin marketplace add a7aadly1987-hub/amazon-ads-mena-skill
+/plugin marketplace add AhmedHendawyAI/amazon-ads-mena-skill
 /plugin install amazon-ads-mena@amazon-ads-mena
 ```
 
 **Claude Code (manual)**
 ```bash
-git clone https://github.com/a7aadly1987-hub/amazon-ads-mena-skill
+git clone https://github.com/AhmedHendawyAI/amazon-ads-mena-skill
 cp -r amazon-ads-mena-skill/skills/amazon-ads-mena ~/.claude/skills/
 ```
 
@@ -110,7 +110,7 @@ Sellers on amazon.sa / .ae / .com.tr / .com.be: open an issue with what works in
 
 ## 👤 Author
 **Ahmed Adly Hendawy** — freelancer: e-commerce, Amazon & Meta/Google ads, web & apps.
-[LinkedIn](https://www.linkedin.com/in/ahmed-adly-hendawy/) · [GitHub](https://github.com/a7aadly1987-hub)
+[LinkedIn](https://www.linkedin.com/in/ahmed-adly-hendawy/) · [GitHub](https://github.com/AhmedHendawyAI)
 
 If this saved you money, ⭐ the repo — it helps other MENA sellers find it.
 
